@@ -1,6 +1,11 @@
 {
   "name": "niche-finder",
-  "owner": { "name": "Mohammadalipanhwar11" },
+  "owner": {
+    "name": "Mohammadalipanhwar11"
+  },
+  "metadata": {
+    "description": "Niche research skill for Claude Code: Keyword Planner + SERP check + Ahrefs, with high-ticket seed lists."
+  },
   "plugins": [
     {
       "name": "niche-finder",
