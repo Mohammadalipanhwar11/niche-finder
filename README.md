@@ -116,4 +116,4 @@ Please keep `niche.py` dependency-free.
 
 ## License
 
-[MIT](LICENSE). Free to use, modify and share.
+Proprietary. See [LICENSE](LICENSE). Personal use only; redistribution and resale are not permitted.

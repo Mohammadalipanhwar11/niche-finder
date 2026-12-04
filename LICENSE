@@ -1,21 +1,39 @@
-MIT License
+Niche Finder — Proprietary License
 
-Copyright (c) 2026 Mohammadalipanhwar11
+Copyright (c) 2026 Mohammadalipanhwar11. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This software, including the skill instructions (SKILL.md), scripts, reference
+files and documentation (the "Software"), is proprietary and confidential.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Grant. If you obtained the Software through an authorized sale or with the
+   copyright holder's written permission, you are granted a personal,
+   non-exclusive, non-transferable, revocable license to install and use the
+   Software for your own research and business purposes, on machines you
+   control.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Restrictions. You may not, without prior written permission:
+   a. copy, redistribute, publish, share, sell, sublicense, rent or lend the
+      Software or any part of it;
+   b. upload the Software, or a modified or derived version of it, to any
+      skill, plugin, prompt or code marketplace, directory or public repository;
+   c. remove or alter this license or any copyright notice.
+
+3. Modifications. You may modify the Software for your own use only. Modified
+   versions remain subject to this license and may not be distributed.
+
+4. Prior versions. Copies of version 1.0.0 obtained while it was published
+   under the MIT License remain under that license. This license applies to
+   all later versions.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+   EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+   ARISING FROM THE SOFTWARE OR ITS USE.
+
+6. Termination. This license ends automatically if you breach it. On
+   termination you must delete all copies of the Software.
+
+Where the Software was bought through a marketplace, that marketplace's buyer
+terms also apply; if they conflict with this license, the marketplace terms
+govern for that purchase.
