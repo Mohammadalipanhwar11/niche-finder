@@ -1,0 +1,12 @@
+{
+  "name": "niche-finder",
+  "owner": { "name": "Mohammadalipanhwar11" },
+  "plugins": [
+    {
+      "name": "niche-finder",
+      "source": "./",
+      "description": "Find low-competition, monetizable niches with Keyword Planner + SERP checks + Ahrefs.",
+      "version": "1.0.0"
+    }
+  ]
+}

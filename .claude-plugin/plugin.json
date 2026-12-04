@@ -1,0 +1,10 @@
+{
+  "name": "niche-finder",
+  "version": "1.0.0",
+  "description": "Find low-competition, monetizable niches by combining Google Keyword Planner, a manual SERP check, and Ahrefs — using paid credits last, on the fewest keywords.",
+  "author": { "name": "Mohammadalipanhwar11", "url": "https://github.com/Mohammadalipanhwar11" },
+  "homepage": "https://github.com/Mohammadalipanhwar11/niche-finder",
+  "repository": "https://github.com/Mohammadalipanhwar11/niche-finder",
+  "license": "MIT",
+  "keywords": ["seo", "keyword-research", "niche", "ahrefs", "keyword-planner", "calculator-sites", "micro-saas"]
+}
